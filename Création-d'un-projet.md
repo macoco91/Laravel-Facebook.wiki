@@ -83,4 +83,4 @@ Si dans votre BDD, vous pouvez voir les utilisateurs crée, c'est que la connexi
     ![docs/Base-login.png](docs/Base-login.png)
 
 -   Page une fois connecté
-    ![docs/Base-logged_in.png](docs/Base-logged_in.png)
+    ![docs/Base-logged_in.png](https://github.com/WebstartDev/laravel-facebook-MacInLife/blob/master/docs/Base-logged_in.png)
